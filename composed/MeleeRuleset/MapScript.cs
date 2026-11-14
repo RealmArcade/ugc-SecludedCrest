@@ -1858,10 +1858,10 @@ public partial class MapScript : IWasmModule, ILobbyScript
 	}
 
 	/// <summary>
-	///     Reads the parameters the lobby's host configured for this match, so a host can seat more players, offer more or
-	///     fewer building options per draw, allow more copies of one building, multiply capacity and stored productions, and switch on
-	///     mirrored drafting or an open building pool. Every one of them falls back to the value this ruleset states, which
-	///     is what a lobby that touched nothing plays.
+	///     Reads the values the lobby's host chose for the settings this ruleset declared, so a host can offer more or fewer
+	///     building options per build, allow more copies of one building, multiply capacity and stored productions, and
+	///     switch on mirrored drafting or an open building pool. Every one of them falls back to the value this ruleset
+	///     states, which is what a match whose lobby holds no value for it plays.
 	/// </summary>
 	/// <param name="api">The game API the match runs through.</param>
 	protected void ReadMatchOptions(IGameAPI api)

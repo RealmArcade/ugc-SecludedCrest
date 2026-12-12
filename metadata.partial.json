@@ -1,7 +1,7 @@
 {
   "MapProperties": {
     "MapName": "Secluded Crest",
-    "ShroudType": "ExplorationShroud"
+    "ShroudType": "Full"
   },
   "Templates": {
     "Units": [

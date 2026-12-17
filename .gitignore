@@ -4,3 +4,4 @@ obj/
 *.jit.elf
 MapScript.debug.json
 authority.pid
+__pycache__/
